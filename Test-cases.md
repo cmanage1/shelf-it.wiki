@@ -15,3 +15,9 @@
 
 ### 6. User searches for "Harry Potter" and clicks "Add to Shelf"
 ![User story 6](https://github.com/cmanage1/shelf-it/blob/master/__tests__/case_6.gif)
+
+### 7. User removes book from Shelf
+![User story 7](https://github.com/cmanage1/shelf-it/blob/master/__tests__/case_7.gif)
+
+### 8. User clicks preview from Search
+![User story 8](https://github.com/cmanage1/shelf-it/blob/master/__tests__/case_8.gif)
