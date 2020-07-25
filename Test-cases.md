@@ -21,3 +21,9 @@
 
 ### 8. User clicks preview from Search
 ![User story 8](https://github.com/cmanage1/shelf-it/blob/master/__tests__/case_8.gif)
+
+### 9. User changes password
+![User story 9](https://github.com/cmanage1/shelf-it/blob/master/__tests__/case_9.gif)
+
+### 10. User wants to get Forgotten Password Reset
+![User story 10](https://github.com/cmanage1/shelf-it/blob/master/__tests__/case_10.gif)
